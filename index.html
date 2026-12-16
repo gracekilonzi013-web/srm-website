@@ -1,0 +1,483 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device=width,initial-scale=1.0">
+   <title>SRM- Supernatural Revival Movemement</title>
+
+   <style>
+     body{
+         margin: 0;
+         font-family: Arial, sans-serif;
+         background: #111124;
+         color: white;
+     }
+     header{
+           background: #17172d;
+           padding: 20px;
+           text-align: center;
+    }
+    header h2{
+           color: gold;
+    }
+    nav a{
+        colour: white;
+        text-decoration: none;
+        margin: 10px;
+  }
+  .hero{
+       text-align: center;
+       padding: 100px 20px
+       background: linear-gradient(135deg, #252044, #111124);
+  }
+  .hero h1{
+         font-size: 40px;
+         color: gold;
+  }
+  section{
+        padding: 50px 20px;
+        text-align: center;
+    }
+    .about{
+         background: #f5f0e8;
+         color: #222;
+    }
+    .pillars{
+           display: flex;
+           justify-content: center;
+           gap: 20px;
+           flex-wrap: wrap;
+    }
+    .card{
+        background: #292744;
+        padding: 25px;
+        width: 200px;
+        border-redius: 12px;
+    }
+    .card h3{
+        color: gold;
+    }
+    footer{
+         background: #080812;
+         padding: 20px;
+         text-align: center;
+    }
+    .logo{
+        width: 180px;
+        height: auto;
+        display: block;
+        margin: 10px auto;
+        opacity: 0.8;
+    }
+    header{
+         background-color: #101326;
+         color: #D4AF37;
+         text-align: center;
+         padding: 25px 15px
+    }
+    header h2{
+         color: #D4AF37;
+         font-size: 28px;
+    }
+    header h3{
+         color: #D4AF37;
+         font-size: 24p;
+    }
+    header p{
+         color: white;
+         letter-spacing: 3px;
+    }
+    nav{
+       margin-top: 20px;
+    }
+    nav a{
+       color: #D4AF37;
+       text-decoration: none;
+       margin: 15px
+       font-size: 18px;
+   }
+   nav a:hover{
+        color: white;
+    }
+    .hero {
+    background: #101326;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    color: #D4AF37;
+    font-size: 42px;
+}
+
+.hero h2 {
+    font-size: 28px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #D4AF37;
+    color: #101326;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.hero-btn:hover {
+    background: white;
+}
+.about {
+    background: #17172d;
+    color: white;
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.about h2 {
+    color: #D4AF37;
+    font-size: 32px;
+}
+
+.about h3 {
+    color: #D4AF37;
+    margin-top: 30px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: 15px auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+.pillars {
+    background: #101326;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.pillars h2 {
+    color: #D4AF37;
+    font-size: 32px;
+}
+
+.pillars-intro {
+    margin-bottom: 30px;
+}
+
+.pillar-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.pillar-card {
+    border: 2px solid #D4AF37;
+    border-radius: 10px;
+    padding: 25px;
+    width: 250px;
+    background: #17172d;
+}
+
+.pillar-card h3 {
+    color: #D4AF37;
+    font-size: 24px;
+}
+
+.pillar-card p {
+    line-height: 1.7;
+}
+.leadership {
+    background: #17172d;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.leadership h2 {
+    color: #D4AF37;
+}
+
+.leadership p {
+    max-width: 700px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+.leader-card {
+    border: 2px solid #D4AF37;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 400px;
+    margin: 30px auto;
+    background: #101326;
+}
+
+.leader-card h3 {
+    color: #D4AF37;
+}
+footer {
+    background: #0a0b18;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 2px solid #D4AF37;
+}
+
+footer h2 {
+    color: #D4AF37;
+}
+
+footer p {
+    line-height: 1.6;
+}
+
+.copyright {
+    font-size: 14px;
+    margin-top: 20px;
+    color: #cccccc;
+}
+nav{
+  margin-top: 20px;
+}
+nav a{
+    color: #D4AF37;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+nav a:hover{
+   color: white;
+}
+@media screen and (max-width: 600px) {
+
+    header h2 {
+        font-size: 26px;
+    }
+
+    header h3 {
+        font-size: 18px;
+    }
+
+    .logo {
+        width: 140px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .pillar-card {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .about,
+    .pillars,
+    .leadership {
+        padding: 40px 15px;
+    }
+    .contact {
+    background: #101326;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact h2 {
+    color: #D4AF37;
+    font-size: 32px;
+}
+
+.contact p {
+    line-height: 1.8;
+    font-size: 17px;
+.email-link{
+     color: #D4AF37;
+     text-decoration: none;
+     font-weight: bold;
+     font-size: 17px;
+}
+.email-link:hover{
+     color: white;
+     text-decoration: underline;
+}
+ </style>
+</head>
+
+<body>
+<header>
+    <img src="SRM-logo.jpeg" alt="SRM Dove Logo" class="logo">
+    <h2>SRM</h2>
+    <h3>The Supernatural Revival Movement</h3>
+    <p>Purity| Intimacy| Prosperity</p>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#pillars">Our Pillars</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#contact">Contact</a>
+    </nav>
+</header>
+<div class="hero" id="home">
+     <h1>Welcome to SRM<h1>
+     <h2>The Supernatural Revival Movement</h2>
+     <p>A generation raised in Purity, Intimacy, and Prosperity,
+           grounded in the Word of God and committed to making impact.
+     </p>
+     <a href="#about" class="hero-btn">Discover SRM</a>
+</div>
+<section class="about" id="about">
+<section class="about" id="about">
+
+    <h2>ABOUT SRM</h2>
+
+    <h3>Who We Are</h3>
+
+    <p>
+        Supernatural Revival Movement (SRM) is a movement
+        committed to raising a generation that knows God,
+        walks in His ways and lives a life of purpose.
+    </p>
+
+    <h3>Our Foundation</h3>
+
+    <p>
+        We are built on the three pillars of Purity,
+        Intimacy and Prosperity, with Jesus Christ
+        at the centre of everything we do.
+    </p>
+
+    <h3>Our Mission</h3>
+
+    <p>
+        To raise a generation rooted in the Word of God,
+        growing in intimacy with Jesus and making
+        a meaningful impact.
+    </p>
+
+</section>
+     <h2>About SRM</h2>
+     <p>
+        SRM(Supernatural Revival Movement) is a ministry founded on three pillars: Purity, Intimacy,
+        Prosperity.
+     </p>
+     <p>
+        We stand for raising believers who are grounded on the Word of God.
+    </p>
+    <p>
+       We believe in making impact and raising a generation that has intimacy with Jesus.
+    </p>
+</section>
+<section class="pillars" id="pillars">
+    <h2>OUR THREE PILLARS</h2>
+    <p class="pillars-intro">
+        The foundation of the Supernatural Revival Movement.
+    </p>
+
+    <div class="pillar-container">
+
+        <div class="pillar-card">
+            <h3>Purity</h3>
+            <p>
+                Living a life that honours God through
+                our thoughts, words and actions.
+            </p>
+        </div>
+
+        <div class="pillar-card">
+            <h3>Intimacy</h3>
+            <p>
+                Growing in a close and personal relationship
+                with Jesus Christ.
+            </p>
+        </div>
+
+        <div class="pillar-card">
+            <h3>Prosperity</h3>
+            <p>
+                Living a purposeful and fruitful life
+                that reflects God's goodness.
+            </p>
+        </div>
+
+    </div>
+</section>
+<section class="leadership" id="leadership">
+    <h2>OUR LEADERSHIP</h2>
+
+    <p>
+        SRM is guided by spiritual leadership
+        committed to raising a generation rooted
+        in God and growing in intimacy with Jesus.
+    </p>
+
+    <div class="leader-card">
+        <h3>Spiritual Father</h3>
+        <h2>Urbane Gydraffe</h2>
+        <p>Spiritual Father of the Supernatural Revival Movement.</p>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <h2>CONTACT SRM</h2>
+
+    <p>
+        Would you like to connect with the
+        Supernatural Revival Movement?
+    </p>
+
+    <p>
+        Reach us through our official email:</p>
+    <a href="mail to:the supernaturalrevivalmovement@gmail.com"
+             class="email-link">
+             thesupernaturalrevivalmovement@gmail.com
+    </a>
+    <p>Follow us on Facebook;</p>
+    <a href="https://www.facebook.com/share/p/1ERvuHRvXN/"
+       target="_blank"
+       class="email-link">
+       Visit SRM on Facebook
+    </a>
+</section>
+<footer>
+    <h2>SRM</h2>
+    <p>The Supernatural Revival Movement</p>
+    <p>Purity | Intimacy | Prosperity</p>
+
+    <p class="copyright">
+        &copy; 2026 Supernatural Revival Movement.
+        All Rights Reserved.
+    </p>
+</footer>
+</body>
+</html>
+       
